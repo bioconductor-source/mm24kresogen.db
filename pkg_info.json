@@ -1,0 +1,8 @@
+{
+  "filename": "mm24kresogen.db_2.5.0.tar.gz",
+  "maintainer": "Simon de Bernard <simon.debernard@altrabio.com>",
+  "package": "mm24kresogen.db",
+  "source_ver": "src/contrib/mm24kresogen.db_2.5.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/mm24kresogen.db_2.5.0.tar.gz",
+  "version": "2.5.0"
+}
